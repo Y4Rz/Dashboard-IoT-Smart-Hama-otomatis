@@ -24,8 +24,8 @@ Broker: `broker.hivemq.com:1883` (tanpa TLS).
 ## 2. Clone + setup di laptop masing-masing (sekali di awal)
 
 ```bash
-git clone https://github.com/Y4Rz/ProjectIot-x-Smartfarm.git
-cd ProjectIot-x-Smartfarm
+git clone https://github.com/Y4Rz/Dashboard-IoT-Smart-Hama.git
+cd Dashboard-IoT-Smart-Hama
 
 # install dependency PHP
 composer install

@@ -3,7 +3,6 @@
 Dokumen ini dibaca semua anggota sebelum mulai. Tujuannya satu: environment sama,
 repo sama, alur git sama, dan tiap jobdesk bisa kerja paralel tanpa menunggu yang lain.
 
-Repo: `https://github.com/Y4Rz/ProjectIot-x-Smartfarm`. Branch utama: `main`.
 Aplikasi: **Smart Hama** — monitoring & pengusir hama (Laravel 11 + PostgreSQL +
 HiveMQ + ESP32). Dashboard Blade + Tailwind CDN + Chart.js, tanpa build.
 

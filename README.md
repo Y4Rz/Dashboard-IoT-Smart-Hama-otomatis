@@ -5,7 +5,7 @@ broker MQTT HiveMQ, dan dashboard web Laravel. Telemetry masuk 1x/detik lewat MQ
 disimpan ke database, ditampilkan realtime di dashboard, dan perintah kontrol
 dikirim balik ke alat lewat topik MQTT yang sama.
 
-## Tim 
+## 👥 Tim (Universitas Jenderal Soedirman)
 
 | Anggota | NIM | Bidang | Branch |
 |---|---|---|---|
@@ -13,15 +13,19 @@ dikirim balik ke alat lewat topik MQTT yang sama.
 | Muhammad Faizal Khabibi | H1H024003 | Database & REST API | `jobdesk-2` |
 | Lulu Waskito Adi | H1H024001 | Frontend dashboard & dokumentasi | `jobdesk-3` |
 
+Pembagian teknis per langkah: [`responsi/inisialisasi.md`](responsi/inisialisasi.md)
+lalu [`responsi/jobdesk-1.md`](responsi/jobdesk-1.md) (Bahtiar),
+[`responsi/jobdesk-2.md`](responsi/jobdesk-2.md) (Faizal),
+[`responsi/jobdesk-3.md`](responsi/jobdesk-3.md) (Lulu).
 
-## Alur git (3 laptop berbeda)
+## 🌿 Alur git (3 laptop berbeda)
 
 Tiap anggota clone repo, setup `.env` + database sendiri, kerja di branch
 `jobdesk-1/2/3`, commit dari akun GitHub masing-masing, push, lalu merge via
-Pull Request (1 approve teman).
+Pull Request (1 approve teman) dengan urutan **jobdesk-2 → jobdesk-1 → jobdesk-3**.
+Detail lengkap di [`responsi/inisialisasi.md`](responsi/inisialisasi.md) bagian 2, 4, 5.
 
-
-## Arsitektur
+## 🏗️ Arsitektur
 
 ```text
 ESP32 + sensor/aktuator ──publish 1 dtk──> HiveMQ broker ──> Worker Laravel (mqtt:subscribe-hama)
@@ -30,7 +34,7 @@ ESP32 + sensor/aktuator ──publish 1 dtk──> HiveMQ broker ──> Worker 
         └──subscribe kontrol──────────────────────┘<──publish kontrol── Laravel HTTP (blade + REST API)
 ```
 
-## Komponen & Pin (ESP32 DevKit 30)
+## 🔌 Komponen & Pin (ESP32 DevKit 30)
 
 | Komponen | GPIO | Keterangan |
 |---|---|---|
@@ -54,7 +58,7 @@ Keluar BAHAYA jika jarak > 55 cm (histeresis 5 cm).
 
 Firmware otomatis pindah ke MANUAL saat menerima perintah aktuator.
 
-## Endpoint
+## 🔗 Endpoint
 
 | Method | Endpoint | Pemilik | Fungsi |
 |---|---|---|---|
@@ -65,7 +69,7 @@ Firmware otomatis pindah ke MANUAL saat menerima perintah aktuator.
 | GET | `/api/sensor/history?limit=50` | Faizal | Riwayat + `threshold{near_cm:50, far_cm:55}` |
 | GET | `/api/control/logs?limit=20` | Faizal | Audit perintah |
 
-## Menjalankan
+## 🚀 Menjalankan
 
 ```bash
 composer install

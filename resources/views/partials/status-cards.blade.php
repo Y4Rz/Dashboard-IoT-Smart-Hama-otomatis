@@ -1,4 +1,4 @@
-{{-- Milik Lulu: kartu status AMAN/WASPADA/BAHAYA + parameter sensor/aktuator --}}
+{{-- Milik Bahtiar: kartu status AMAN/WASPADA/BAHAYA + parameter sensor/aktuator --}}
 @php
   $s = $latest->status ?? 'AMAN';
   $desc = [
